@@ -1,0 +1,24 @@
+{
+  "name": "scratch-assets-crawler",
+  "version": "1.0.0",
+  "description": "Scratch assets downloader",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "download": "node index.js"
+  },
+  "dependencies": {
+    "fs": "^0.0.1-security",
+    "http-proxy-agent": "^7.0.2",
+    "https-proxy-agent": "^7.0.6",
+    "node-fetch": "^2.6.7",
+    "path": "^0.12.7"
+  },
+  "keywords": [
+    "scratch",
+    "assets",
+    "downloader"
+  ],
+  "author": "",
+  "license": "MIT"
+}
